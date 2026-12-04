@@ -1,4 +1,4 @@
-# Nightstand Library
+#This is my Nightstand Library
 
 A responsive book library storefront with a navy and black theme. Browse the
 catalog, search and filter by genre, save favorites, add books to a demo basket,
