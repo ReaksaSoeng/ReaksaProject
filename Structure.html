@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171a31">
+  <meta name="description" content="A heartfelt love letter from REAKSA, made just for you.">
+  <title>REAKSA's feelings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Design.css">
+  <script src="My.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__glow ambient__glow--one"></div>
+    <div class="ambient__glow ambient__glow--two"></div>
+    <div class="ambient__moon"></div>
+    <div class="sky-stars" id="sky-stars"></div>
+    <div class="falling-leaves" id="falling-leaves"></div>
+    <div class="particles" id="particles"></div>
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#welcome" aria-label="REAKSA's feelings, home">
+      <img class="wordmark__icon" src="assets/reaksa-logo.jpg" alt="">
+      <span>REAKSA's feelings</span>
+    </a>
+    <div class="music-player">
+      <button class="music-toggle" id="music-toggle" type="button" aria-expanded="false" aria-controls="music-player-panel">
+        <span class="music-toggle__icon" aria-hidden="true">♫</span>
+        <span id="music-label">Listen to About You</span>
+      </button>
+      <div class="music-player__panel" id="music-player-panel" hidden>
+        <iframe
+          id="spotify-embed"
+          title="About You by The 1975 on Spotify"
+          src="about:blank"
+          loading="lazy"
+          allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+        <p class="music-player__fallback">Having trouble? <a href="https://open.spotify.com/track/1fDFHXcykq4iw8Gg7s5hG9" target="_blank" rel="noopener noreferrer">Open on Spotify</a></p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome__cover" aria-hidden="true">
+        <img src="assets/hero-cover.jpg" alt="" fetchpriority="high">
+      </div>
+      <div class="welcome__content">
+        <p class="eyebrow"><span class="eyebrow__line"></span> A note from my heart <span class="eyebrow__line"></span></p>
+        <h1 id="welcome-title">For the most beautiful<br>girl in my world <span class="title-heart" aria-hidden="true">♥</span></h1>
+        <p class="welcome__subtitle">I made you a little something. Take a breath, get cozy, and open it when you're ready.</p>
+        <div class="envelope" id="envelope" aria-hidden="true">
+          <div class="envelope__letter"><span>for you</span><span class="envelope__letter-heart">♥</span></div>
+          <div class="envelope__body"></div>
+          <div class="envelope__flap"></div>
+          <div class="envelope__seal">♥</div>
+        </div>
+        <button class="button button--primary open-button" id="open-letter" type="button">
+          <span>Open my letter</span><span class="button__arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="welcome__footnote"><span aria-hidden="true">✦</span> written with all my love <span aria-hidden="true">✦</span></p>
+      </div>
+      <a class="scroll-cue" href="#letter" aria-label="Scroll to the letter"><span></span></a>
+    </section>
+
+    <section class="letter-section section-pad" id="letter" aria-labelledby="letter-heading">
+      <div class="section-shell letter-layout">
+        <div class="letter-aside reveal">
+          <p class="eyebrow eyebrow--left">Just between us</p>
+          <h2 class="section-title" id="letter-heading">A few words<br><em>from my heart.</em></h2>
+          <div class="letter-aside__ornament" aria-hidden="true">♡</div>
+          <p class="letter-aside__note">Take all the time you need.<br>This one's yours.</p>
+        </div>
+        <article class="letter-paper reveal" aria-label="A love letter">
+          <div class="letter-paper__top"><span>✦ &nbsp; A LETTER FOR YOU &nbsp; ✦</span><span class="letter-paper__date" id="letter-date"></span></div>
+          <p class="letter-greeting" id="letter-greeting"></p>
+          <div class="letter-copy" id="letter-copy"></div>
+          <p class="letter-signoff" id="letter-signoff"></p>
+          <span class="letter-paper__heart" aria-hidden="true">♥</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="reasons-section section-pad" id="reasons" aria-labelledby="reasons-heading">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">If I had forever, I'd still need more reasons</p>
+          <h2 class="section-title" id="reasons-heading">Reasons why <em>I love you</em></h2>
+          <p class="section-intro">I could fill a thousand pages. Here are just a few that make my heart feel like home.</p>
+        </div>
+        <div class="reasons-grid">
+          <article class="reason-card reveal"><span class="reason-card__number">01</span><span class="reason-card__icon" aria-hidden="true">☼</span><h3>Your beautiful heart</h3><p>The way you care so deeply makes the world softer, kinder, and brighter.</p><span class="reason-card__heart" aria-hidden="true">♥</span></article>
+          <article class="reason-card reveal"><span class="reason-card__number">02</span><span class="reason-card__icon" aria-hidden="true">✧</span><h3>Your one-of-a-kind laugh</h3><p>It's my favorite sound. Even an ordinary day feels special when I hear it.</p><span class="reason-card__heart" aria-hidden="true">♥</span></article>
+          <article class="reason-card reveal"><span class="reason-card__number">03</span><span class="reason-card__icon" aria-hidden="true">♡</span><h3>The way you see me</h3><p>You make me feel understood, safe, and loved exactly as I am.</p><span class="reason-card__heart" aria-hidden="true">♥</span></article>
+          <article class="reason-card reveal"><span class="reason-card__number">04</span><span class="reason-card__icon" aria-hidden="true">☾</span><h3>Every little thing</h3><p>Your quirks, your dreams, your sleepy hello—there's no part of you I don't adore.</p><span class="reason-card__heart" aria-hidden="true">♥</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="memories-section section-pad" id="memories" aria-labelledby="memories-heading">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Little moments, kept close</p>
+          <h2 class="section-title" id="memories-heading">Our <em>beautiful memories</em></h2>
+          <p class="section-intro">The best moments are the ones I get to share with you.</p>
+        </div>
+        <div class="memory-filters reveal" role="group" aria-label="Filter our memories">
+          <button class="memory-filter" type="button" data-memory-filter="all" aria-controls="memory-gallery" aria-pressed="true">All memories</button>
+          <button class="memory-filter" type="button" data-memory-filter="her" aria-controls="memory-gallery" aria-pressed="false">Her</button>
+          <button class="memory-filter" type="button" data-memory-filter="together" aria-controls="memory-gallery" aria-pressed="false">Us together</button>
+          <button class="memory-filter" type="button" data-memory-filter="game" aria-controls="memory-gallery" aria-pressed="false">Game nights</button>
+        </div>
+        <p class="memory-filter-status" id="memory-filter-status" aria-live="polite">Showing all 13 memories</p>
+        <div class="memory-grid memory-grid--expanded" id="memory-gallery">
+          <figure class="memory-card reveal" data-memory-category="her">
+            <!-- Photos live in assets/memories. Replace an image, alt text, or caption here; duplicate a figure to add more. -->
+            <img src="assets/memories/memory-01.jpeg" alt="A playful selfie with a pink cat filter and a handwritten I love you message." loading="lazy">
+            <figcaption><span class="memory-card__caption">A tiny “saranghae” from my favorite girl.</span><span class="memory-card__number">01 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card reveal" data-memory-category="her">
+            <img src="assets/memories/memory-02.jpeg" alt="A close-up selfie with a playful pout." loading="lazy">
+            <figcaption><span class="memory-card__caption">That pout that always makes me smile.</span><span class="memory-card__number">02 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card memory-card--portrait reveal" data-memory-category="her">
+            <img src="assets/memories/memory-03.png" alt="A close-up selfie with a playful expression and a red hair clip." loading="lazy">
+            <figcaption><span class="memory-card__caption">Your softest, silliest little expression.</span><span class="memory-card__number">03 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card reveal" data-memory-category="her">
+            <img src="assets/memories/memory-04.jpeg" alt="A cozy selfie with a peace sign beside a red pillow." loading="lazy">
+            <figcaption><span class="memory-card__caption">A little peace sign, a lot of love.</span><span class="memory-card__number">04 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card memory-card--game reveal" data-memory-category="game">
+            <img src="assets/memories/memory-05.jpeg" alt="A mobile game screenshot showing colorful character cards from a match." loading="lazy">
+            <figcaption><span class="memory-card__caption">Our late-night games and favorite little victories.</span><span class="memory-card__number">05 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card reveal" data-memory-category="her">
+            <img src="assets/memories/memory-06.jpeg" alt="A close portrait selfie with long dark hair and a soft expression." loading="lazy">
+            <figcaption><span class="memory-card__caption">My beautiful girl, glowing in every light.</span><span class="memory-card__number">06 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card reveal" data-memory-category="her">
+            <img src="assets/memories/memory-07.jpeg" alt="A playful close-up selfie with a fingertip resting on her cheek." loading="lazy">
+            <figcaption><span class="memory-card__caption">That playful little cheek poke always makes me smile.</span><span class="memory-card__number">07 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card memory-card--illustration reveal" data-memory-category="together">
+            <img src="assets/memories/memory-08.png" alt="An anime-style couple together beneath the lights at night." loading="lazy">
+            <figcaption><span class="memory-card__caption">Our little story, glowing under the night lights.</span><span class="memory-card__number">08 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card reveal" data-memory-category="her">
+            <img src="assets/memories/memory-09.jpeg" alt="A cozy portrait selfie wearing glasses and a red character-print top." loading="lazy">
+            <figcaption><span class="memory-card__caption">My pretty girl in her cozy, cute look.</span><span class="memory-card__number">09 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card reveal" data-memory-category="her">
+            <img src="assets/memories/memory-10.jpeg" alt="A softly lit portrait selfie with a playful sideways glance." loading="lazy">
+            <figcaption><span class="memory-card__caption">One little glance and my heart skips.</span><span class="memory-card__number">10 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card memory-card--game reveal" data-memory-category="game">
+            <img src="assets/memories/memory-11.jpeg" alt="A second mobile game screenshot showing character cards and match selections." loading="lazy">
+            <figcaption><span class="memory-card__caption">One more game night for our memory book.</span><span class="memory-card__number">11 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card memory-card--couple reveal" data-memory-category="together">
+            <img src="assets/memories/memory-12.png" alt="A photo-booth-style portrait of a couple standing together." loading="lazy">
+            <figcaption><span class="memory-card__caption">The best picture is the one with you.</span><span class="memory-card__number">12 / 13</span></figcaption>
+          </figure>
+          <figure class="memory-card memory-card--game reveal" data-memory-category="game">
+            <img src="assets/memories/memory-13.jpg" alt="A mobile game loading screen with two hero cards and the Cambodian flag." loading="lazy">
+            <figcaption><span class="memory-card__caption">A new match, another memory we share.</span><span class="memory-card__number">13 / 13</span></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note reveal"><span aria-hidden="true">✿</span> Every little moment of you is a favorite. <span aria-hidden="true">✿</span></p>
+      </div>
+    </section>
+
+    <section class="time-section section-pad" aria-labelledby="time-heading">
+      <div class="section-shell time-card reveal">
+        <span class="time-card__sparkle time-card__sparkle--one" aria-hidden="true">✦</span>
+        <span class="time-card__sparkle time-card__sparkle--two" aria-hidden="true">✧</span>
+        <p class="eyebrow">And every day since</p>
+        <h2 class="section-title" id="time-heading">Us, in every <em>little moment.</em></h2>
+        <p class="time-card__intro">I've been lucky enough to love you for...</p>
+        <p class="time-card__since" id="relationship-start-date"></p>
+        <div class="counter" id="love-counter" aria-label="Time we've been together">
+          <div class="counter__unit"><span class="counter__value" id="counter-days">0</span><span class="counter__label">days</span></div>
+          <span class="counter__dot">·</span>
+          <div class="counter__unit"><span class="counter__value" id="counter-hours">00</span><span class="counter__label">hours</span></div>
+          <span class="counter__dot">·</span>
+          <div class="counter__unit"><span class="counter__value" id="counter-minutes">00</span><span class="counter__label">minutes</span></div>
+          <span class="counter__dot">·</span>
+          <div class="counter__unit"><span class="counter__value" id="counter-seconds">00</span><span class="counter__label">seconds</span></div>
+        </div>
+        <p class="time-card__forever">...and I'd choose you for every one to come. <span aria-hidden="true">♥</span></p>
+      </div>
+    </section>
+
+    <section class="final-section" aria-labelledby="final-heading">
+      <div class="final-section__inner reveal">
+        <span class="final-section__ornament" aria-hidden="true">♡</span>
+        <p class="eyebrow">One more thing, my love</p>
+        <h2 class="section-title" id="final-heading">My heart has<br><em>one last thing</em> to say.</h2>
+        <button class="button button--light" id="surprise-button" type="button">One last surprise <span aria-hidden="true">♥</span></button>
+      </div>
+      <p class="footer-note">Made with all my love, just for you. <span aria-hidden="true">♡</span></p>
+    </section>
+  </main>
+
+  <div class="memory-lightbox" id="memory-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" aria-hidden="true">
+    <button class="memory-lightbox__close" id="lightbox-close" type="button" data-lightbox-control aria-label="Close photo">×</button>
+    <button class="memory-lightbox__arrow memory-lightbox__arrow--previous" id="lightbox-previous" type="button" data-lightbox-control aria-label="Previous photo">‹</button>
+    <figure class="memory-lightbox__figure">
+      <img class="memory-lightbox__image" id="lightbox-image" alt="">
+      <figcaption class="memory-lightbox__caption" id="lightbox-caption"></figcaption>
+      <p class="memory-lightbox__count" id="lightbox-count" aria-live="polite"></p>
+    </figure>
+    <button class="memory-lightbox__arrow memory-lightbox__arrow--next" id="lightbox-next" type="button" data-lightbox-control aria-label="Next photo">›</button>
+  </div>
+
+  <div class="surprise" id="surprise" role="dialog" aria-modal="true" aria-labelledby="surprise-message" aria-hidden="true">
+    <button class="surprise__close" id="close-surprise" type="button" aria-label="Close surprise">×</button>
+    <div class="surprise__hearts" id="surprise-hearts" aria-hidden="true"></div>
+    <div class="surprise__content">
+      <span class="surprise__small-heart" aria-hidden="true">♥</span>
+      <p class="eyebrow">My favorite promise</p>
+      <h2 id="surprise-message">No matter how many times I live this life,<br><em>I will always choose you.</em></h2>
+      <p class="surprise__signoff">Today, tomorrow, and every lifetime after. <span aria-hidden="true">♥</span></p>
+    </div>
+  </div>
+</body>
+</html>
