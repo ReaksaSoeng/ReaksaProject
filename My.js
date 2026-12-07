@@ -1,6 +1,6 @@
-// Personalize her name, your date, and the letter here; replace sample gallery photos in Structure.html.
+
 const LOVE_NOTE = {
-  // Change herName and relationshipStart to make this page yours.
+  
   herName: "my love",
   relationshipStart: "2020-09-17T00:00:00",
   letter: [
